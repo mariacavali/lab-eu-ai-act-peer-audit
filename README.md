@@ -1,28 +1,25 @@
-# MIRA — GDPR Privacy Audit
+# Audit Your Teammate's Project — Intellectus
 
-This repository contains Marija Kavaliauskaite's Ironhack Week 7 mandatory lab, **“LAB | Same product, privacy lens.”** It is an educational GDPR consulting audit, not formal legal advice.
+**Track:** Module 7 — EU AI Act<br>
+**Lab:** Audit your teammate's project<br>
+**Status:** Required
 
-## Scenario
+This repository contains Marija Kavaliauskaite and Elza Paegle's independent peer audit of **Intellectus — Social Impact Intelligence**, built by Gretel and Paola.
 
-MIRA is an AI Creative Director and remote editorial photography product. Its journey may collect a user's name and birth details, written business and creative responses, visual preferences, optional inspiration images, and an optional personal reference photograph. MIRA synthesises those inputs into an internal “Creative DNA” and generates a five-frame campaign or moodboard. AI/model and infrastructure providers may process some inputs, but their identities and contractual arrangements are not evidenced.
+## Deliverables
 
-## Previous AI Act context
+- [`intellectus_peer_audit_evidence_log.md`](intellectus_peer_audit_evidence_log.md) — reviewed evidence, Phase 1 annotations, first-pass classification table, and clarifying-questions log
+- [`intellectus_eu_ai_act_peer_audit_report.md`](intellectus_eu_ai_act_peer_audit_report.md) — structured independent audit report and recommendation
+- [`intellectus_peer_audit_debrief_and_work_plan.md`](intellectus_peer_audit_debrief_and_work_plan.md) — completed five-step builder debrief, joint closing note, and stretch remediation plan
+- [`instructions.md`](instructions.md) — assignment instructions
+- [`rubric.md`](rubric.md) — grading criteria
 
-The preceding assessment generally treated MIRA as a limited-risk/transparency use rather than an Annex III high-risk system, subject to implementation details. That classification does not replace GDPR analysis: the AI Act and GDPR apply in parallel to different aspects of the product.
+## Conclusion
 
-## Repository contents
+**Proceed with conditions.** The documented consulting use is outside Article 5 prohibited practices and the Annex III high-risk areas, while Article 50 transparency duties may apply depending on the production AI functionality. Production should wait for an authenticated security boundary, confirmed vendors and transparency controls, GDPR governance, and an auditable consultant-approval step.
 
-- [`gdpr-audit-pack.md`](gdpr-audit-pack.md) — fact pattern, data map, rights and risk analysis, law stacking, client memo, and conclusion.
-- [`peer-review.md`](peer-review.md) — the required blank partner-review rubric, client response, and debrief fields.
-- [`optional/dpia-outline.md`](optional/dpia-outline.md) — concise DPIA scoping outline and evidence gaps.
-- [`optional/privacy-by-design-checklist.md`](optional/privacy-by-design-checklist.md) — conservative control-status checklist.
+## Review method
 
-## Key conclusion
+The first-pass classification was completed from the builders' system description and technical documentation without reviewing their self-audit conclusions. The builders' response was considered only during the required debrief, which is recorded separately.
 
-**GO WITH CONDITIONS.** MIRA's creative use case does not appear to involve legally or similarly significant automated decisions, but launch should be conditional on a verified data map and lawful bases, vendor and transfer due diligence, a documented DPIA decision, and working access/deletion processes.
-
-## Peer-review status
-
-Peer-review scores, feedback, the client response, and the debrief are intentionally left open until the required partner swap and discussion take place. No partner feedback has been fabricated.
-
-Where evidence is unavailable, the deliverables use **“TBD — legal review.”**
+This is an educational assessment, not legal advice, a conformity assessment, or certification.
