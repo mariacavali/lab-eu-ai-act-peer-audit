@@ -1,25 +1,22 @@
-# Audit Your Teammate's Project — Intellectus
+# GDPR Peer Audit — Intellectus
 
-**Track:** Module 7 — EU AI Act<br>
-**Lab:** Audit your teammate's project<br>
-**Status:** Required
+This repository contains the Ironhack lab **“Audit your teammate's project — GDPR lens.”**
 
-This repository contains Marija Kavaliauskaite and Elza Paegle's independent peer audit of **Intellectus — Social Impact Intelligence**, built by Gretel and Paola.
+**Audited project:** Intellectus — Social Impact Intelligence<br>
+**Project builders / teammates:** Gretel and Paola<br>
+**Auditors:** Marija Kavaliauskaite and Elza Paegle
 
-## Deliverables
+## File map
 
-- [`intellectus_peer_audit_evidence_log.md`](intellectus_peer_audit_evidence_log.md) — reviewed evidence, Phase 1 annotations, first-pass classification table, and clarifying-questions log
-- [`intellectus_eu_ai_act_peer_audit_report.md`](intellectus_eu_ai_act_peer_audit_report.md) — structured independent audit report and recommendation
-- [`intellectus_peer_audit_debrief_and_work_plan.md`](intellectus_peer_audit_debrief_and_work_plan.md) — completed five-step builder debrief, joint closing note, and stretch remediation plan
-- [`instructions.md`](instructions.md) — assignment instructions
-- [`rubric.md`](rubric.md) — grading criteria
+- [`intellectus_data_processing_brief.md`](intellectus_data_processing_brief.md) — teammate system brief, personal-data summary, role map, transfer assessment, and clarifying questions
+- [`intellectus_gdpr_peer_audit_report.md`](intellectus_gdpr_peer_audit_report.md) — structured GDPR findings, recommendation, and disclaimer
+- [`intellectus_gdpr_obligations_checklist.md`](intellectus_gdpr_obligations_checklist.md) — evidence-based GDPR compliance checklist
+- [`intellectus_gdpr_debrief.md`](intellectus_gdpr_debrief.md) — Phase 5 agenda and the one remaining manual deliverable
 
-## Conclusion
+## Status
 
-**Proceed with conditions.** The documented consulting use is outside Article 5 prohibited practices and the Annex III high-risk areas, while Article 50 transparency duties may apply depending on the production AI functionality. Production should wait for an authenticated security boundary, confirmed vendors and transparency controls, GDPR governance, and an auditable consultant-approval step.
+The desk-based audit is complete from the available project documentation. The recommendation is **proceed with conditions**: keep the current demo controlled, but do not move to production processing of personal data until the controller, vendors, lawful bases, transparency, retention, rights, transfers, and security controls are documented and implemented.
 
-## Review method
+The GDPR-specific teammate debrief and joint closing note are still pending. A previous AI Act debrief is preserved in Git history but is not presented as evidence that this separate GDPR discussion occurred.
 
-The first-pass classification was completed from the builders' system description and technical documentation without reviewing their self-audit conclusions. The builders' response was considered only during the required debrief, which is recorded separately.
-
-This is an educational assessment, not legal advice, a conformity assessment, or certification.
+This is an educational assessment, not legal advice.
